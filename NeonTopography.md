@@ -38,5 +38,42 @@ Die Konturen entstehen in Echtzeit aus Perlin-Noise, werden in 60 Schichten übe
 
 Dieses Stück ist der perfekte Kontrast zu den organischen, weichen Arbeiten – pure, klare, leuchtende Geometrie in unendlicher Weite.
 
-Nächstes Kapitel?  
-Sag „weiter“ für **Voronoi Stained-Glass mit Zeit** oder nenne mir den nächsten Titel.
+Cyberpunk:
+
+[Cyberpunk 2077 – Das offizielle Buch | Gratis-PDF - Piggyback.com](https://www.piggyback.com/online-guide/cyberpunk-2077/de/)
+
+[Cyberpunk 2020 Night City juego de Rol.pdf - WordPress.com](https://bibliocecifi.files.wordpress.com/2017/05/cyberpunk-2020-night-city-juego-de-rol.pdf)
+
+[Cyberpunk 2077: Komplettlösung und Tipps für Night City (v.1.5x)](https://www.beastieguides.de/cyberpunk-2077-komplettloesung/)
+
+Cyberpunk in der Kunst:
+
+[The Tech and Art of Cyberspaces in Cyberpunk 2077](https://history.siggraph.org/wp-content/uploads/2022/06/2021-Talks-Swierad_The-Tech-and-Art-of-Cyberspaces-in-Cyberpunk-2077.pdf)
+
+[Cyberpunk 2077 Digital Artbook | PDF - Scribd](https://www.scribd.com/document/733331280/Cyberpunk-2077-Digital-Artbook)
+
+[BLACKOUT](https://content.e-bookshelf.de/media/reading/L-22376530-b5755522d2.pdf)
+
+Neon-Art:
+
+[Domestic Neon.pdf - Visions West Contemporary](https://www.visionswestcontemporary.com/artist/178/pdf/Domestic%20Neon.pdf)
+
+[Wir geben Buchstaben das Licht - Neonart](https://neonart.si/wp-content/uploads/2024/05/Neonart-Katalog-AT-230x230-WEB-V05-04.10.2021.pdf)
+
+[SWS I Ausstellung NEON, LED & Co. Faltblatt 02 FREIGEGEBEN.indd](https://www.schauwerk-sindelfingen.de/Schauwerk/pdfs/2024/NEON-LED-Co.-Faltblatt_web.pdf)
+
+Futurismus:
+
+[FT Marinetti Manifest des Futurismus - Monoskop](https://monoskop.org/images/c/c7/Marinetti_FT_1909_1993_Manifest_des_Futurismus.pdf)
+
+[Die Futuristen](https://archive.org/download/diefuturistenzwe00bocc/diefuturistenzwe00bocc.pdf)
+
+[Zum Verhältnis von Gewalt und Ästhetik im italienischen Futurismus](https://library.oapen.org/handle/20.500.12657/32452)
+
+Perlin-Noise:
+
+[Appendix B: Perlin Noise](https://www.cl.cam.ac.uk/teaching/1718/FGraphics/Appendix%20B%20-%20Perlin%20Noise.pdf)
+
+[Perlin Noise Function](https://www.cs.montana.edu/courses/spring2005/525/students/Thiesen1.pdf)
+
+[Algorithmische Kunst durch Maus und Tastatur - Neville Walo](https://nevillewalo.ch/assets/docs/Maturarbeit%20Walo%20Neville.pdf)
