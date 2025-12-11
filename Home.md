@@ -43,7 +43,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: MausX = Tempo, 'r' = neue Seed, 's' = speichern.  
    Tipp: Basierend auf dem legendären BASIC-One-Liner, aber auf Steroiden.
 
-4. **Field of Flowering Particles**  
+4. **[Field of Flowering Particles](FieldOfFloweringParticles)**  
    Ästhetik: Zarter Frühlingsgarten – Partikel folgen einem Flowfield und blühen von Punkten zu Blüten auf.  
    Versionen: Eine Hauptversion mit Noise-Flow.  
    Features: MausX = Flow-Speed, 'r' = neue Partikel, 's' = speichern.  
