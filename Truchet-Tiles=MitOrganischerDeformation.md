@@ -73,5 +73,18 @@ Perfekt für: VR-Vorführungen, Installationen, 360°-Videos
 ### Technische Notiz
 Alle Versionen sind shader-frei und laufen daher auch auf älteren Rechnern oder im Browser (p5.js-Port möglich). Der Glow entsteht rein durch `blendMode(ADD)` und leichte Verschiebung des gesamten Bildes.
 
-Du hast jetzt drei völlig unterschiedliche Interpretationen desselben Konzepts – von minimalistisch-elegant bis immersiv-3D.  
-Nächstes Kapitel? Sag einfach „weiter“ für **10PRINT auf Psychedelika** oder nenne mir den nächsten Titel.
+Truchet-Tiles:
+
+[Generalizations of Truchet Tiles - The Bridges Archive](https://archive.bridgesmathart.org/2020/bridges2020-191.pdf)
+
+[Truchet Tilings and their Generalisations - Eric Lord's Home Page](https://ericlord.neocities.org/ericsfiles/pdfs/68.pdf)
+
+[Truchet: 4x4 patterns with four-fold rotational symmetry - GitHub](https://raw.githubusercontent.com/dmackinnon1/Truchet-Book/main/book.pdf)
+
+Organische Formen in der Kunst:
+
+3D in Processing:
+
+Truchet-Tiles im Bauhaus:
+
+Truchet-Tiles bei Wassily Kandinsky:
