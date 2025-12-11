@@ -28,7 +28,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: 'c' = Mood wechseln, 's' = speichern.  
    Tipp: Perfekt als Screensaver.
 
-2. **Truchet-Tiles mit organischer Deformation**  
+2. **[Truchet-Tiles mit organischer Deformation](Truchet-Tiles=MitOrganischerDeformation)**  
    Ästhetik: Elegante, geometrische Muster, die wie lebendige Seide oder Marmorierung wogen.  
    Versionen: 
    - Basis (Bögen in Kacheln mit Noise-Verzerrung).  
