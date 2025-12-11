@@ -45,3 +45,13 @@ Die Farbe wird aus einer Basis-Hue pro Partikel + Lebensphase berechnet → jede
 - `blendMode(ADD)` durch `blendMode(SCREEN)` → noch weicherer Look
 
 Dieses Stück ist eines der poetischsten der ganzen Sammlung – es braucht ein paar Sekunden Geduld, belohnt aber mit purem Frühling im Bildschirm.
+
+Field of Flowering Particles:
+
+Punkte und Kreise in der Kunst:
+
+Punkte und Kreise bei Wassily Kandinsky:
+
+Trails:
+
+Trails bei Wassily Kandinsky / Bauhaus:
