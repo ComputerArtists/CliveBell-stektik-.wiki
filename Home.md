@@ -69,7 +69,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: 'c' = Palette wechseln, 's' = speichern.  
    Tipp: Fühlt sich wie eine futuristische Landkarte an.
 
-8. **Voronoi-Stained-Glass mit Zeit**  
+8. **[Voronoi-Stained-Glass mit Zeit](Voronoi-Stained-GlassMitZeit)**  
    Ästhetik: Dynamisches Voronoi-Diagramm als Buntglas-Fenster, Zellen bewegen sich, mit Glow-Outline.  
    Versionen: Mit Bild-Auswahl ('o' = eigenes Foto laden als Farbquelle).  
    Features: 'r' = neue Punkte, 's' = speichern.  
