@@ -49,7 +49,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: MausX = Flow-Speed, 'r' = neue Partikel, 's' = speichern.  
    Tipp: Hypnotisch meditativ.
 
-5. **Glitch Garden**  
+5. **[Glitch Garden](GlitchGarden)**  
    Ästhetik: Symmetrischer, fraktaler Garten, der periodisch glitcht (RGB-Shift, Scanlines) und sich heilt.  
    Versionen: 
    - Basis (mit Glitch-Effekten).  
