@@ -83,8 +83,31 @@ Truchet-Tiles:
 
 Organische Formen in der Kunst:
 
+[WACHSENDE FORMEN | Kunstmuseum Heidenheim](https://kunstmuseum-heidenheim.de/wp-content/uploads/2021/11/Broschuere_final-mit-VG-Bild-Kunst-22.11.2021-Printmedien-Wachsende-Formen.-Naturprozesse-in-de.pdf)
+
+[Urformen der Kunst](https://digital.ub.uni-paderborn.de/download/pdf/7685302.pdf)
+
+[KUNSTHÖRSAAL - Freie Universität Berlin](https://www.fu-berlin.de/sites/weiterbildung/gasthoerstudium/kunsthoersaal/Bildnachweise/Bildnachweise_Szameitat_Ornamente.pdf)
+
 3D in Processing:
+
+[Primitives 3D / Examples / Processing.org](https://processing.org/examples/primitives3d)
+
+[P3D / Processing.org](https://processing.org/tutorials/p3d/)
+
+[Noise 3D / Examples / Processing.org](https://processing.org/examples/noise3d)
 
 Truchet-Tiles im Bauhaus:
 
+[GMU:Meandering through Space/Part1 - Bauhaus-Universität Weimar](https://www.uni-weimar.de/kunst-und-gestaltung/wiki/GMU:Meandering_through_Space/Part1)
+
+[Tile Maps - Comp Form](https://compform.net/tiles/)
+
+[Geometric art | Colorfield Painting | Tel Aviv - Jessica Moritz](https://www.jessicamoritz.com/present)
+
 Truchet-Tiles bei Wassily Kandinsky:
+
+[Truchet tiles in a CMY color separation. Random rotation ... - Facebook](https://www.facebook.com/groups/tiling/posts/1988479951575540/)
+
+[10_PRINT_121114.pdf - 10 PRINT CHR$(205.5+RND(1)); : GOTO 10](https://10print.org/10_PRINT_121114.pdf)
+
