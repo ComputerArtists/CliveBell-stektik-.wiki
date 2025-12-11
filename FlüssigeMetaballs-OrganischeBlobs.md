@@ -47,3 +47,40 @@ Alle 12 Original-Ideen plus dieser nachträglich gerettete Bonus-Perle – jede 
 Danke für deine Geduld und deinen scharfen Blick.  
 Die Reise ist vollendet. 🌿✨
 
+Der Blob in der Philosophie:
+
+[MEHR SEIN ALS SCHLEIM - Das ARTE Magazin](https://www.arte-magazin.de/blob/)
+
+[Blob: Ein Schleimpilz im Zoo sorgt für Aufsehen · Dlf Nova](https://www.deutschlandfunknova.de/beitrag/blob-ein-schleimpilz-im-zoo-sorgt-fuer-aufsehen)
+
+[Was ist ein Blob? | Blob-Speicherung - Cloudflare](https://www.cloudflare.com/de-de/learning/cloud/what-is-blob-storage/)
+
+Der Blob in der Kunst:
+
+[Die Suche nach dem „Blob“. – Mythen, Märchen und Materie](https://designundtechnik.kunstuni-linz.at/mmm2020/2020/03/30/die-suche-nach-dem-blob/)
+
+[Blob-Art Challenge | Pinnguaq](https://pinnguaq.com/wp-content/uploads/2020/05/Pinnguaq-Activity-BlobArtChallenge.pdf)
+
+Der Meta-Ball in Kunst:
+
+[MetaballCacluator](https://www.desmos.com/calculator/hkvv0eydjf?lang=de)
+
+[Implicit surfaces](https://paulbourke.net/geometry/implicitsurf/index.html)
+
+[Blender Meta-Ball](https://docs.blender.org/manual/en/latest/modeling/metas/introduction.htm)
+
+Simulation von Bobs:
+
+[How to Simulate and Render Blobs - pyromuffin](https://www.pyromuffin.com/2019/02/how-to-simulate-and-render-blobs.html)
+
+[Blob Sallad](https://www.blobsallad.se/)
+
+[Programming Soft Body Physics and Blobs - Gorilla Sun](https://www.gorillasun.de/blog/soft-body-physics-and-blobs/)
+
+Simulation von Meta-Ball:
+
+[Metaball Madness - The Rigging Of An Implicit Surface Character](https://graphics.pixar.com/library/ElioOooooRig/paper.pdf)
+
+[GPU-based Fast Ray Casting for a Large Number of Metaballs](https://kanamori.cs.tsukuba.ac.jp/projects/metaball/eg08_metaballs.pdf)
+
+[Integrating GPU-based fluid simulation with Metaball rendering](https://www.cg.tuwien.ac.at/research/publications/2022/Lackner_2022/Lackner_2022-Bachelor%20thesis.pdf)
