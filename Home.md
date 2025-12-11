@@ -63,7 +63,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: 'r' = neue Mandala, 's' = speichern.  
    Tipp: Ideal für Meditation.
 
-7. **Neon Topography**  
+7. **[Neon Topography](NeonTopography)**  
    Ästhetik: Cyberpunk-Höhenlinien aus Perlin-Noise, von oben betrachtet, mit Neon-Glow.  
    Versionen: 3D mit PeasyCam für Erkundung.  
    Features: 'c' = Palette wechseln, 's' = speichern.  
