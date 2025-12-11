@@ -40,3 +40,45 @@ Dieses Stück ist das magischste und immersivste der gesamten Sammlung – ein l
 
 Nächstes (und letztes) Kapitel?  
 Sag „weiter“ für **Eternal Sunset Grid** (in der 8-Welten-Version) – dann ist die Dokumentation komplett!
+
+Dunkelheit in der Philosophie:
+
+[(PDF) Der Geist in der Stufe seiner Dunkelheit - ResearchGate](https://www.researchgate.net/publication/305469673_Der_Geist_in_der_Stufe_seiner_Dunkelheit)
+
+[Das Licht und seine Wirkungen: ein formales Gesetz des Intellekts](https://download.uni-mainz.de/fb05-philosophie-schopenhauer/files/2019/02/N_02_Kaemmerer.pdf)
+
+[1. Einleitung: „Aufklärung“, Licht und Wissen](https://www.ife.uzh.ch/dam/jcr:ffffffff-ddf6-e1f2-ffff-ffffeaf25ac6/009_Gesamt0405.pdf)
+
+Dunkelheit in der Kunst:
+
+[Die Dunkelheit – Das Licht – Das Mysteriöse - Gymnasium Eppendorf](https://www.gymnasium-eppendorf.de/wp-content/uploads/2021/09/Die-Dunkelheit_Das-Licht_Carl-Angerer.pdf)
+
+[Licht und Schatten](https://www.hvhs-alterode.de/fileadmin/user_upload/Licht-und-Schatten.pdf)
+
+[Funktionen der künstlichen Beleuchtung und der Dunkelheit](https://depositonce.tu-berlin.de/bitstream/11303/4106/1/krause_katharina.pdf)
+
+
+Kosmischer Raum in der Philosophie:
+
+[Herbert Hörz Kosmische Rätsel in philosophischer Sicht](https://leibnizsozietaet.de/wp-content/uploads/2012/11/02_hoerz3.pdf)
+
+[Nina Hager, Der Traum vom Kosmos Philosophische Überlegungen ...](http://www.max-stirner-archiv-leipzig.de/dokumente/Hager-Kosmos.pdf)
+
+[Felix Hausdorffs Erkenntniskritik von Zeit und Raum](https://wg.geschichte.uni-frankfurt.de/epple_hausdorffs_erkenntniskritik_v161121.pdf)
+
+Kosmischer Raum in der Kunst:
+
+[Kosmische Kunst - Keplerstern Verlag](https://www.keplerstern.de/assets/download/Klinghammer_Kosmische_Kunst_AH157.pdf)
+
+[Der Kosmos als Kunstwerk - wie Künstlersinne das All begreifen](https://www.hep.physik.uni-siegen.de/~grupen/kukokoeln.pdf)
+
+[Über Zwischenräume – Kunst und Kosmos](https://dr-streit-tue.de/gego_und_christianmorgenstern.pdf)
+
+
+Iridescent-Effekt:
+
+[Color Appearance of Iridescent Objects - SciSpace](https://scispace.com/pdf/color-appearance-of-iridescent-objects-37eey6y42n.pdf)
+
+[Rendering Iridescent Colors Appearing on Natural Objects](https://home.hiroshima-u.ac.jp/kin/publications/PG00/iridescent_colors.pdf)
+
+[IRIDESCENT KUW AIT - Refubium - Freie Universität Berlin](https://refubium.fu-berlin.de/bitstream/handle/fub188/33412/Dissertation_Hindelang.pdf?sequence=1&isAllowed=y)
