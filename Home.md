@@ -37,7 +37,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: MausX = Tempo, 'r' = neue Welt, 's' = speichern.  
    Tipp: Super für Tapeten-Generierung.
 
-3. **10PRINT auf Psychedelika**  
+3. **[10PRINT auf Psychedelika](10PRINTaufPsychedelika)**  
    Ästhetik: Retro-Computerkunst trifft 70er-Tapete – diagonale Linien in driftenden HSV-Farben mit Rotation und Glow.  
    Versionen: Eine Hauptversion mit variabler Geschwindigkeit.  
    Features: MausX = Tempo, 'r' = neue Seed, 's' = speichern.  
