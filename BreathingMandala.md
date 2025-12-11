@@ -40,3 +40,34 @@ Viele Nutzer berichten, dass sie nach ein paar Minuten tatsächlich mit dem Mand
 
 Dieses Stück ist das medidativste und emotionalste der gesamten Serie. Es braucht keine Interaktion – es wirkt einfach.
 
+Mandala im Buddhismus:
+
+[MA 2 Das Mandala | Buddhismus-Unterricht](https://buddhismus-unterricht.org/wp-content/uploads/2018/02/MA-2-Das-Mandala.pdf)
+
+[Das Mandala – der heilige Kreis im tantrischen Buddhismus](http://www.klausantons.de/wp-content/uploads/2013/02/2005-Antons-Das-Mandala-Der-heilige-Kreis-im-tantrischen-Buddhismus.pdf)
+
+[DIE VORBEREITENDEN ÜBUNGEN Teil 4: Die Ma¶ðala-Darbringung](https://www.tibet.de/fileadmin/migration/pdf/tibu/2001/tibu057-2001-06-tn-mandala.pdf)
+
+Mandala im Hinduismus:
+
+[Mandalas](https://info2.sermon-online.com/german/MartinKamphuis/Mandalas_20190604.pdf)
+
+[Mandala Bedeutung – Symbolik, Spiritualität & Wanddeko](https://yandala.com/mandala-bedeutung-die-spirituelle-kraft-der-heiligen-kreise/?srsltid=AfmBOopHHsXSzHVq3ACFw6EVm3VGE1TV2oPPg6ta8zRdoctoeCggm_qg)
+
+[Mandala - Tombow Europe](https://www.tomboweurope.com/inspiration/mandala)
+
+Symmetrie in der Kunst:
+
+[Symmetrie und Schönheit in Kunst und Wissenschaft](http://joachimschummer.net/papers/2006_Symmetrie_Krohn.pdf)
+
+[Beeinflussung der Symmetrie-Wahrnehmung durch abstrakte Kunst](https://opus.bsz-bw.de/msh/files/843/MSH_BA_Kaya_090224.pdf)
+
+[Symmetrien, Asymmetrien, Ernst HAECKEL und die Malerei - Zobodat](https://www.zobodat.at/pdf/STAPFIA_0056_0317-0338.pdf)
+
+Symmetrie bei Piet Mondrian:
+
+[Der abstrakte und geometrische Ansatz von Piet Mondrian | P55.ART](https://www.p55.art/de/blogs/p55-magazin/der-abstrakte-und-geometrische-ansatz-von-piet-mondrian?srsltid=AfmBOorAYxok3NRIiNVCJVUOnYQkW5QMhmwLca2bKk3Y_VS_An6uOBuD)
+
+[SYMMETRIEN BEl PI ET MON DRIAN ? - pentagitter.ch](https://pentagitter.ch/penta/downloads/symmetrien%20bei%20mondrian.pdf)
+
+[Gleichgewicht in der Asymmetrie - Piet Mondrians Bild Tableau I](https://museenkoeln.de/portal/bild-der-woche.aspx?bdw=1998_32)
