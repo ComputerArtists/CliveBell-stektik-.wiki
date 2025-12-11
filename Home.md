@@ -87,7 +87,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
     Features: 's' = speichern.  
     Tipp: Magisch und lebendig.
 
-11. **Eternal Sunset Grid**  
+11. **[Eternal Sunset Grid](EternalSunsetGrid)**  
     Ästhetik: Endlos scrollendes 3D-Grid in ewigen Sonnenuntergangsfarben.  
     Versionen: Mit 8 Welten (Classic, Cotton Candy, etc.).  
     Features: 1–8 = Welt wechseln, MausX = Geschwindigkeit, 's' = speichern.  
