@@ -51,3 +51,43 @@ Du wirst sehen: Es fühlt sich an, als würde flüssiges Quecksilber mit Regenb�
 
 Viel Freude mit deinem Liquid Mirror – es ist eines der stärksten Stücke der gesamten Kollektion.  
 Wenn du bereit bist, gehen wir als Nächstes zur Dokumentation von „Truchet-Tiles mit organischer Deformation“ über (inkl. aller drei Versionen: Bögen, Kreise und 3D-Sphären). Sag einfach „weiter“.
+
+Spiegel in der bildenden Kunst:
+
+[Wenn Bilder philosophisch werden - Gemalte Spiegel als Reflexion ...](http://elib.uni-stuttgart.de/bitstream/11682/7774/1/hub103.pdf)
+
+[22. Spiegel in der Bildkunst. Die Praxen und Theorien der Malerei ...](https://brill.com/display/book/9783846750070/BP000024.pdf?srsltid=AfmBOorg33j2doEMQdlDdtsR9SXwZWeg9sBG8Hzcly2LxGBvExXyBqiB)
+
+[Spiegelungen als illusionäre Aussichten des Unverhofften in ...](https://www.niklasgoldbach.de/_DIV/Kreuzer_Spiegelungen%20des%20Unverhofften%20(Furtenagel,%20Gumpp,%20Duchamp,%20Magritte,%20Goldbach,%20Hofmannsthals%20Reitergeschichte,%20Finchers%20Fight%20Club).pdf)
+
+Labyrinthe in der bildenden Kunst:
+
+[DIALO G DER - SciDok](https://scidok.sulb.uni-saarland.de/bitstream/20.500.11880/23656/1/Labyrinth_Kunste._Intermedialitat_und_Modernitat_eines_Mythos.pdf)
+
+[Labyrinthe: Herkunft und literarische Varianten - Mythos-Magazin](https://www.mythos-magazin.de/mythosforschung/sl_labyrinthe.pdf)
+
+[ProjektLabyrinth.pdf - Labyrinth international](https://www.labyrinth-international.org/files/downloads/ProjektLabyrinth.pdf)
+
+Chromatik in der bildenden Kunst:
+
+[Chromatisch-Polyphone Farbe in der Malerei Adolf Fleischmanns](http://archiv.ub.uni-heidelberg.de/artdok/4243/1/Dittmann_Chromatisch_Polyphone_Farbe_in_der_Malerei_Adolf_Fleischmanns_1987.pdf)
+
+[Chroma - Color - Farbe. Ursprung und Funktion der Farbmetapher in ...](https://schott-campus.com/wp-content/uploads/2016/04/roch_chroma-color-farbe.pdf)
+
+[Studien zur Farbraumkonzeption in der Malerei des 19. und 20 ...](https://d-nb.info/1257542982/34)
+
+Heinz Mack:
+
+[Heinz Mack am «Lindenpiatz» - dkl.li](https://dkl.li/download.php?file=24027.pdf)
+
+[enk](https://zacheta.art.pl/public/upload/mediateka/pdf/64f5df85b900a.pdf)
+
+[Heinz Mack and the Sahara Project - Guggenheim Museum](https://www.guggenheim.org/wp-content/uploads/2021/08/ZERO_Mack_SaharaProject_transcript.pdf)
+
+3D in Processing:
+
+[How to make a simple 3D in processing](https://www.uni-weimar.de/kunst-und-gestaltung/wiki/images/How_to_make_a_simple_3D_in_processing.pdf)
+
+[Tut-Processing-P3D.pdf - TH Köln](https://www.gm.th-koeln.de/~konen/WPF-Spiele/materialien/Tut-Processing-P3D.pdf)
+
+[Using Processing with Architectural 3D Modelling - CumInCAD](https://papers.cumincad.org/data/works/att/ecaade2016_199.pdf)
