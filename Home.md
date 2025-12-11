@@ -93,7 +93,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
     Features: 1–8 = Welt wechseln, MausX = Geschwindigkeit, 's' = speichern.  
     Tipp: Unendliche Ruhe.
 
-12. **Flüssige Metaballs / Organische Blobs** (Bonus aus der Liste)  
+12. **[Flüssige Metaballs / Organische Blobs](FlüssigeMetaballs-OrganischeBlobs)** (Bonus aus der Liste)  
     Ästhetik: Weiche, biomorphe Blobs wie Lava-Lampen, mit Farbverläufen.  
     Versionen: Basis mit Perlin-Noise. (Nicht explizit entwickelt, aber hier eine einfache Implementierung:)  
 
