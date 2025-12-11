@@ -57,7 +57,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: 'r' = neuer Garten, 's' = speichern.  
    Tipp: Emotionale Mischung aus Schönheit und Verfall.
 
-6. **Breathing Mandala**  
+6. **[Breathing Mandala](BreathingMandala)**  
    Ästhetik: Hochsymmetrisches Mandala, das pulsiert, atmet und rotiert – sakral und hypnotisch.  
    Versionen: Eine Hauptversion mit Sinus-Wellen.  
    Features: 'r' = neue Mandala, 's' = speichern.  
@@ -130,10 +130,8 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
 - **Erweiterung**: Füge MIDI-Input, Webcam-Integration oder Export nach Blender hinzu (z. B. für OBJ-Dateien).
 - **Probleme**: Wenn ein Sketch langsam ist, reduziere Schleifen (z. B. numParticles) oder deaktiviere Glow (blendMode).
 
-## Lizenz & Credits
-
-- **Lizenz**: Creative Commons CC0 – nutze, teile, modifiziere frei.  
-- **Inspiration**: Basierend auf deiner Idee-Sammlung und klassischen generativen Kunst (z. B. Heinz Mack, Truchet, Perlin).  
+## Lizenz & Credits  
+- **Inspiration**: Basierend auf ComputerArtis_ThL Idee-Sammlung und klassischen generativen Kunst (z. B. Heinz Mack, Truchet, Perlin).  
 - **Entwickelt mit**: Grok von xAI – für dich, 2025.  
 
 Falls du Erweiterungen oder eine GitHub-Repo brauchst, lass es mich wissen!
