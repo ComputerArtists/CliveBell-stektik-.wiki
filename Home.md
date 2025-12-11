@@ -81,7 +81,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: 1–5 = Stil wechseln, Leertaste = sofort zerfallen, 'r' = neu, 's' = speichern.  
    Tipp: Melancholisch-poetisch.
 
-10. **Iridescent Fractal Butterflies**  
+10. **[Iridescent Fractal Butterflies](IridescentFractalButterflies)**  
     Ästhetik: Schillernde, fraktale Schmetterlinge in Schwärmen, Flügel glänzen je nach Winkel.  
     Versionen: 3D mit PeasyCam für Immersion.  
     Features: 's' = speichern.  
