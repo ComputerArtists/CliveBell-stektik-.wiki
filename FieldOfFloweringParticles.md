@@ -48,10 +48,20 @@ Dieses Stück ist eines der poetischsten der ganzen Sammlung – es braucht ein 
 
 Field of Flowering Particles:
 
+[[quant-ph/0411121] Excited Field of Particle in Quantum Theory - arXiv](https://arxiv.org/abs/quant-ph/0411121)
+
+[The Hidden Geometry of Flowers](https://ia802808.us.archive.org/11/items/HiddenGeometryOfFlowersByK.Critchlow/Hidden%20Geometry%20of%20Flowers%20by%20K.%20Critchlow.pdf)
+
+[What is a “field” of flowers? - Quora](https://www.quora.com/What-is-a-%E2%80%9Cfield%E2%80%9D-of-flowers)
+
 Punkte und Kreise in der Kunst:
 
-Punkte und Kreise bei Wassily Kandinsky:
+[Das Kreisen im Quadrat der Kunst ist keine Quadratur des ... - Reuffel](https://www.reuffel.de/annot/564C42696D677C7C393738333933333732323634357C7C504446.pdf?sq=3)
+
+[Der Kreis als Universalzeichen - Andrea von Braun Stiftung](https://www.avbstiftung.de/fileadmin/user_upload/LP_AvB_Hofmeister_Alexandra.pdf)
+
+[der Punkt- Kunst kann jeder Deine Kunstaufgabe für diese Woche:](https://www.schulzentrum-stetten-akm.de/wp-content/uploads/2020/06/Der-Punkt-Kunst-kann-jeder.pdf)
 
 Trails:
 
-Trails bei Wassily Kandinsky / Bauhaus:
+[Trail - Wikipedia](https://de.wikipedia.org/wiki/Trail)
