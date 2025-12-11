@@ -19,7 +19,7 @@ Die Skripte wurden schrittweise entwickelt, und einige haben mehrere Versionen (
 
 Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Beschreibung, die Ästhetik und verfügbare Versionen. Die Codes sind in der Konversation oben zu finden – kopiere sie direkt in Processing.
 
-1. **Liquid Mirror / Chromatic Waves**  
+1. **[Liquid Mirror / Chromatic Waves](LiquidMirro-ChromaticWaves)**  
    Ästhetik: Flüssiges, hochglänzendes Chrom mit wabernden Regenbogenreflexen – wie flüssiges Metall in einer spiegelnden Welt.  
    Versionen: 
    - Shader-Version (hochperformant, aber GLSL-Code).  
