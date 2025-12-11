@@ -42,3 +42,43 @@ Dieses Stück ist der perfekte Beweis, dass aus einem einzigen BASIC-Befehl von 
 
 Nächstes Kapitel?  
 Sag einfach „weiter“ für **Field of Flowering Particles** oder nenne mir den nächsten Titel.
+
+QBasic:
+
+[QBASIC „Quick and Dirty“ Befehlsübersicht - Tech-Ecke](https://www.tech-ecke.de/dos/qbasic/downloads/qbasic.pdf)
+
+[Quick BASIC 4.5 - Dr. Walter Kirchgessner](http://www.walterkirchgessner.de/Quick%20BASIC.pdf)
+
+[QBASIC - googlemeier](http://www.googlemeier.de/BASIC_Kurs_VOLKO.pdf)
+
+Basic Dialekte:
+
+[Basic Dialekte (Humboldt) : Hans-Joachim Sacht - Internet Archive](https://archive.org/details/basic-dialekte-humboldt)
+
+[DAS BASIC BUCH - KBasic](https://www.kbasic.org/kbasic-book-de.pdf)
+
+[FreeBASIC-Einsteigerhandbuch](https://users.freebasic-portal.de/nemored/buchBeginner/basicbuchBeginner.pdf)
+
+Print in Basic:
+
+[PRINT - C64-Wiki](https://www.c64-wiki.de/wiki/PRINT)
+
+[BASIC Programming/Beginning BASIC/PRINT, CLS, and END](https://en.wikibooks.org/wiki/BASIC_Programming/Beginning_BASIC/PRINT,_CLS,_and_END)
+
+[PRINT, PRINT - andreas-hoever.de](https://andreas-hoever.de/c64/c64-befehlsreferenz/befehle/p/print-print/)
+
+Commodore-64:
+
+[Commodore: Home](https://www.commodore.net/)
+
+[Das neue Commodore 64 Intern Buch - pagetable.com](https://www.pagetable.com/docs/Das%20neue%20Commodore%2064%20Intern%20Buch.pdf)
+
+[Commodore 64 MicroComputer Handbuch als PDF - C64Games.de](https://www.c64games.de/artikel/Commodore_64_Microcomputer_Handbuch_(de).pdf)
+
+Der 386er:
+
+[Z-386 - High Speed 80386 Personal Computer - Bitsavers.org](http://www.bitsavers.org/pdf/zenith/brochures/ZenithHighSpeedZ-386.pdf)
+
+[PC386sx/MC Personal Computer - User's Manual](https://ardent-tool.com/NCR/Docs/NCR_PC386sx_MC_Users_Manual_May90.pdf)
+
+[INTEL 80386 PROGRAMMER'S REFERENCE MANUAL 1986](https://pdos.csail.mit.edu/6.828/2018/readings/i386.pdf)
