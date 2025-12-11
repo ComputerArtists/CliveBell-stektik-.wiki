@@ -40,5 +40,3 @@ Viele Nutzer berichten, dass sie nach ein paar Minuten tatsächlich mit dem Mand
 
 Dieses Stück ist das medidativste und emotionalste der gesamten Serie. Es braucht keine Interaktion – es wirkt einfach.
 
-Nächstes Kapitel?  
-Sag „weiter“ für **Neon Topography** oder nenne mir den nächsten Titel.
