@@ -75,7 +75,7 @@ Hier eine Übersicht über alle 12 Skripte. Jeder Eintrag enthält eine kurze Be
    Features: 'r' = neue Punkte, 's' = speichern.  
    Tipp: Lade ein Foto für personalisierte Kathedralenfenster.
 
-9. **Soft Geometry Collapse**  
+9. **[Soft Geometry Collapse](SoftGeometryCollapse)**  
    Ästhetik: Perfektes Gitter löst sich langsam auf – Punkte driften, Farben verblassen.  
    Versionen: Mit 5 Stilen (Pastell, Neon, Gold, Chaos, Black Hole).  
    Features: 1–5 = Stil wechseln, Leertaste = sofort zerfallen, 'r' = neu, 's' = speichern.  
